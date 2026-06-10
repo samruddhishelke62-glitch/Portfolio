@@ -1,0 +1,28 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+:root{
+  --primary:#546B41;
+  --secondary:#99AD7A;
+  --accent:#DCCCAC;
+  --bg:#F8F5EF;
+  --text:#2C2C2C;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Outfit',sans-serif;
+  overflow-x:hidden;
+}
+
+section{
+  scroll-margin-top:80px;
+}
