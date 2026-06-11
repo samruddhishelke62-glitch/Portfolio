@@ -1,16 +1,40 @@
-# React + Vite
+# Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive portfolio website built using **React.js** to showcase my skills, projects, education, and contact information.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Responsive Design
+* About Me Section
+* Skills Showcase
+* Projects Section
+* Contact Information
+* Resume View Option
+* Modern UI/UX
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript
+* CSS3
+* Vite
 
-## Expanding the ESLint configuration
+## Projects
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* AI KYC Verification
+* Breast Cancer Detection
+* Smart Weather Dashboard
+* Event Organizer Website
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Author
+
+**Samruddhi Rajesh Shelke**
+B.Tech (Artificial Intelligence & Machine Learning)
+JSPM University, Wagholi

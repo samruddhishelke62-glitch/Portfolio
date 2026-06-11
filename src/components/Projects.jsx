@@ -5,21 +5,24 @@ function Projects() {
   const projects = [
 
     {
-      title:"AI KYC Verification",
-      desc:"AI based customer verification system using face recognition and OCR.",
-      tech:"React, Python, OCR"
+      title: "AI KYC Verification",
+      desc: "AI based customer verification system using face recognition and OCR.",
+      tech: "React, Python, OCR",
+      github: "https://github.com/Rohit30526/byte-breakers.git"
     },
 
     {
-      title:"Breast Cancer Detection",
-      desc:"Machine Learning model to predict breast cancer using medical datasets.",
-      tech:"Python, ML"
+      title: "Solar Energy Generation Prediction",
+      desc: "To predict solar energy output using machine learning.",
+      tech: "Python, ML",
+      github: "https://github.com/YOUR_USERNAME/solar-energy"
     },
 
     {
-      title:"Smart Weather Dashboard",
-      desc:"Weather application with API integration and city search history.",
-      tech:"React, API"
+      title: "Smart Weather Dashboard",
+      desc: "Weather application with API integration and city search history.",
+      tech: "React, API",
+      github: "https://github.com/samruddhishelke62-glitch/weather-app.git"
     }
 
   ];
@@ -32,7 +35,7 @@ function Projects() {
 
       <div className="project-grid">
 
-        {projects.map((project,index)=>(
+        {projects.map((project, index) => (
 
           <div className="project-card" key={index}>
 
@@ -44,9 +47,13 @@ function Projects() {
 
             <div className="project-buttons">
 
-              <a href="#">GitHub</a>
-
-              <a href="#">Live Demo</a>
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
 
             </div>
 
